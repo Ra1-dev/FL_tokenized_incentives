@@ -29,7 +29,7 @@ Mstar is not Pareto-dominant: its lower pooled attacker share comes with higher 
 
 The [paper asset guide](paper/README.md) gives every figure/table, its section, caption, exact companion macros and one regeneration command. It includes all headline findings, cohort definitions and limitations. [Evaluation](docs/EVALUATION.md), [extensions](docs/EXTENSIONS.md), [privacy](docs/PRIVACY.md) and [transfer](docs/FASHION.md) retain the full estimates.
 
-The Overleaf upload is [paper/overleaf_assets.zip](paper/overleaf_assets.zip); rebuild it with `python scripts/package_overleaf.py`. Release 1.0.0 is archived on Zenodo: [10.5281/zenodo.24424418](https://doi.org/10.5281/zenodo.24424418); [10.5281/zenodo.24424417](https://doi.org/10.5281/zenodo.24424417) always resolves to the latest version. The manuscript and a public testnet demonstration are separate deliverables and are not claimed complete.
+The Overleaf upload is [paper/overleaf_assets.zip](paper/overleaf_assets.zip); rebuild it with `python scripts/package_overleaf.py`. Release 1.1.0 adds the parameter sensitivity replay, the adaptive attacker study and the Sepolia demonstration. [10.5281/zenodo.24424417](https://doi.org/10.5281/zenodo.24424417) always resolves to the latest archived release; release 1.0.0 is [10.5281/zenodo.24424418](https://doi.org/10.5281/zenodo.24424418).
 
 The main CUDA grid contains 90 runs. Successful training took 8.78 hours; elapsed execution including interruptions, retries and validation was 16.06 hours. Per-run CPU/GPU timing evidence follows below. Asset regeneration uses recorded summaries and does not train models.
 
@@ -289,8 +289,9 @@ builds `out/support-assets.zip` directly from that commit's Git objects. Its
 manifest records every file hash, the source commit, and which empirical result
 sections are still absent. See [the asset-package notes](docs/ASSETS.md) for
 Overleaf paths, deterministic archives, and software citation metadata.
-`CITATION.cff` and `.zenodo.json` describe software version 1.0.0; the DOI and
-external archival publication remain pending. The frozen training module retains
+`CITATION.cff` and `.zenodo.json` describe software version 1.1.0; each GitHub
+release is archived on Zenodo under the concept DOI
+[10.5281/zenodo.24424417](https://doi.org/10.5281/zenodo.24424417). The frozen training module retains
 its historical version constant for source-digest compatibility; installed
 distribution metadata identifies this release.
 
@@ -394,9 +395,10 @@ python scripts/make_figures.py
 The project is MIT licensed; see [LICENSE](LICENSE). The unmodified OpenZeppelin
 dependencies retain their license and provenance under `third_party/`.
 No unlicensed implementation is incorporated. Cite the author and exact source
-commit using [CITATION.cff](CITATION.cff). The archived release is
-[10.5281/zenodo.24424418](https://doi.org/10.5281/zenodo.24424418) (version 1.0.0);
-[10.5281/zenodo.24424417](https://doi.org/10.5281/zenodo.24424417) cites all versions.
+commit using [CITATION.cff](CITATION.cff). The concept DOI
+[10.5281/zenodo.24424417](https://doi.org/10.5281/zenodo.24424417) cites all versions and
+resolves to the latest release; version 1.0.0 is
+[10.5281/zenodo.24424418](https://doi.org/10.5281/zenodo.24424418).
 
 ## Public testnet demonstration
 

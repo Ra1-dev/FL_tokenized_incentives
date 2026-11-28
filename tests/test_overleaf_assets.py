@@ -31,7 +31,7 @@ def test_upload_is_reproducible_and_binds_every_input(modules, tmp_path):
         for name, entry in manifest['files'].items():
             assert archive.read(name) == (root/name).read_bytes()
             assert package.hashlib.sha256(archive.read(name)).hexdigest() == entry['sha256']
-    assert manifest['software']['version'] == '1.0.0'
+    assert manifest['software']['version'] == '1.1.0'
 
 
 def test_interrupted_upload_preserves_existing_archive(modules, tmp_path, monkeypatch):
