@@ -2,6 +2,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24424417.svg)](https://doi.org/10.5281/zenodo.24424417)
 
+Preprint: [SSRN 7765318](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7765318)
+
 This research codebase studies whether cosine-based rewards pay noise free-riders
 and whether a leave-one-out reference, reputation and stake penalties improve
 the reward distribution. The reproduction target is Sendros et al.,
